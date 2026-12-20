@@ -1,0 +1,11 @@
+# Julia, Python and generated output
+Manifest.toml
+*.cov
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.part.*
+/analysis/integer_grid/work/
+/plot/
+/table36/recomputed/

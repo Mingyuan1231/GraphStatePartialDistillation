@@ -1,0 +1,6 @@
+name = "VertexCenteredSequence"
+uuid = "8cebc048-ae7e-4d6c-97bf-880c1c0d5604"
+version = "0.1.0"
+
+[compat]
+julia = "1.12"
