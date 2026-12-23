@@ -1,6 +1,8 @@
 # Sequence Dependence in the Partial Distillation of Graph States
 
-Code and data for the paper by Mingyuan Wang. The Julia implementation searches for a sequence of stabilizer checks with PairMoment. It retains single and pair error probabilities and uses a maximum-entropy closure. The paper uses a width-32 beam with a tree estimate to rank candidates. Reported output fidelities come from a separate evaluation of the selected sequences.
+Code and data for the paper by Mingyuan Wang, [arXiv:2612.35645](https://arxiv.org/abs/2612.35645) (2026). [Read the PDF](https://arxiv.org/pdf/2612.35645).
+
+The Julia implementation searches for a sequence of stabilizer checks with PairMoment. It retains single and pair error probabilities and uses a maximum-entropy closure. The paper uses a width-32 beam with a tree estimate to rank candidates. Reported output fidelities come from a separate evaluation of the selected sequences.
 
 ## Reproduce the figures and tables
 
@@ -83,3 +85,24 @@ python analysis/verify_reversal_circuit.py
 ```
 
 These scripts verify single-fault counts, the leaf condition for isotropic preparations and reversal at the circuit level, including the biased-fault counterexample.
+
+## Citation
+
+If you use this code or the accompanying data, please cite the paper.
+
+Mingyuan Wang, *Sequence Dependence in the Partial Distillation of Graph States*, [arXiv:2612.35645](https://arxiv.org/abs/2612.35645) [quant-ph] (2026).
+
+```bibtex
+@misc{wang2026sequence,
+  author        = {Wang, Mingyuan},
+  title         = {Sequence Dependence in the Partial Distillation of Graph States},
+  year          = {2026},
+  eprint        = {2612.35645},
+  archivePrefix = {arXiv},
+  primaryClass  = {quant-ph},
+  doi           = {10.48550/arXiv.2612.35645},
+  url           = {https://arxiv.org/abs/2612.35645}
+}
+```
+
+Machine-readable citation metadata is available in [CITATION.cff](CITATION.cff).

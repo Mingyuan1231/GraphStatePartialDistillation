@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this code or the data."
+title: "Sequence Dependence in the Partial Distillation of Graph States — Code and Data"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Mingyuan
+repository-code: "https://github.com/Mingyuan1231/GraphStatePartialDistillation"
+preferred-citation:
+  type: article
+  title: "Sequence Dependence in the Partial Distillation of Graph States"
+  authors:
+    - family-names: Wang
+      given-names: Mingyuan
+  year: 2026
+  journal: arXiv
+  doi: "10.48550/arXiv.2612.35645"
+  url: "https://arxiv.org/abs/2612.35645"
