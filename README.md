@@ -4,6 +4,8 @@ Code and data for the paper by Mingyuan Wang, [arXiv:2612.35645](https://arxiv.o
 
 The Julia implementation searches for a sequence of stabilizer checks with PairMoment. It retains single and pair error probabilities and uses a maximum-entropy closure. The paper uses a width-32 beam with a tree estimate to rank candidates. Reported output fidelities come from a separate evaluation of the selected sequences.
 
+The [error propagation example in Figure 3](https://mingyuanwang.org/publications/sequence-dependence/#example) shows why exchanging two commuting stabilizer checks can change which errors survive.
+
 ## Reproduce the figures and tables
 
 Run the commands below from the repository root. The Python scripts use the included data. They do not require Julia. The versions used for verification were Python 3.12 and Julia 1.12.6.
